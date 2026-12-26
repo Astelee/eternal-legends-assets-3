@@ -1,0 +1,151 @@
+{
+    "frames": {
+        "Stand_001.png": {
+            "frame": {
+                "idx": 0,
+                "x": 264,
+                "y": 580,
+                "w": 270,
+                "h": 341
+            },
+            "sourceSize": {
+                "w": 672,
+                "h": 516
+            },
+            "spriteSourceSize": {
+                "x": 151,
+                "y": 77,
+                "w": 270,
+                "h": 341
+            }
+        },
+            "Attack01_001.png": {
+                "frame": {
+                    "idx": 0,
+                    "x": 1,
+                    "y": 1,
+                    "w": 527,
+                    "h": 237
+                },
+                "sourceSize": {
+                    "w": 672,
+                    "h": 516
+                },
+                "spriteSourceSize": {
+                    "x": 145,
+                    "y": 182,
+                    "w": 527,
+                    "h": 237
+                }
+            },
+            "Attack02_001.png": {
+                "frame": {
+                    "idx": 0,
+                    "x": 1,
+                    "y": 545,
+                    "w": 261,
+                    "h": 321
+                },
+                "sourceSize": {
+                    "w": 672,
+                    "h": 516
+                },
+                "spriteSourceSize": {
+                    "x": 149,
+                    "y": 195,
+                    "w": 261,
+                    "h": 321
+                }
+            },
+            "Danny_001.png": {
+                "frame": {
+                    "idx": 0,
+                    "x": 530,
+                    "y": 1,
+                    "w": 392,
+                    "h": 258
+                },
+                "sourceSize": {
+                    "w": 672,
+                    "h": 516
+                },
+                "spriteSourceSize": {
+                    "x": 155,
+                    "y": 160,
+                    "w": 392,
+                    "h": 258
+                }
+            },
+            "DannyA_001.png": {
+                "frame": {
+                    "idx": 0,
+                    "x": 1,
+                    "y": 240,
+                    "w": 404,
+                    "h": 303
+                },
+                "sourceSize": {
+                    "w": 672,
+                    "h": 516
+                },
+                "spriteSourceSize": {
+                    "x": 115,
+                    "y": 115,
+                    "w": 404,
+                    "h": 303
+                }
+            },
+         
+        "Victory_001.png": {
+            "frame": {
+                "idx": 0,
+                "x": 536,
+                "y": 580,
+                "w": 344,
+                "h": 387
+            },
+            "sourceSize": {
+                "w": 672,
+                "h": 516
+            },
+            "spriteSourceSize": {
+                "x": 0,
+                "y": 29,
+                "w": 344,
+                "h": 387
+            }
+        },
+        "Walk_001.png": {
+            "frame": {
+                "idx": 0,
+                "x": 407,
+                "y": 261,
+                "w": 393,
+                "h": 317
+            },
+            "sourceSize": {
+                "w": 672,
+                "h": 516
+            },
+            "spriteSourceSize": {
+                "x": 115,
+                "y": 99,
+                "w": 393,
+                "h": 317
+            }
+        }
+    },
+    "meta": {
+        "image": "boss035.png",
+        "prefix": "swf/boss035/boss035/",
+        "scale": "1"
+    },
+    "offset": {
+        "footX": 275.6,
+        "footY": 400,
+        "bodyX": 314,
+        "bodyY": 255.05,
+        "headX": 302,
+        "headY": 146.45
+    }
+}

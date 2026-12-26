@@ -1,0 +1,89 @@
+{
+    "frames": {
+        "Attack01_001.png": {
+            "frame": {
+                "idx": 0,
+                "x": 1,
+                "y": 1,
+                "w": 863,
+                "h": 898
+            },
+            "sourceSize": {
+                "w": 1095,
+                "h": 898
+            },
+            "spriteSourceSize": {
+                "x": 153,
+                "y": 0,
+                "w": 863,
+                "h": 898
+            }
+        },
+        "Attack02_001.png": {
+            "frame": {
+                "idx": 0,
+                "x": 866,
+                "y": 1,
+                "w": 996,
+                "h": 725
+            },
+            "sourceSize": {
+                "w": 1095,
+                "h": 898
+            },
+            "spriteSourceSize": {
+                "x": 99,
+                "y": 115,
+                "w": 996,
+                "h": 725
+            }
+        },
+        "Stand_001.png": {
+            "frame": {
+                "idx": 0,
+                "x": 1,
+                "y": 901,
+                "w": 1029,
+                "h": 506
+            },
+            "sourceSize": {
+                "w": 1095,
+                "h": 898
+            },
+            "spriteSourceSize": {
+                "x": 0,
+                "y": 328,
+                "w": 1029,
+                "h": 506
+            }
+        },
+        "Stand_002.png": {
+            "frame": {
+                "idx": 0,
+                "x": 1,
+                "y": 901,
+                "w": 1029,
+                "h": 506
+            },
+            "sourceSize": {
+                "w": 1095,
+                "h": 898
+            },
+            "spriteSourceSize": {
+                "x": 0,
+                "y": 328,
+                "w": 1029,
+                "h": 506
+            }
+        }
+    },
+    "meta": {
+        "image": "boss004a.png",
+        "prefix": "swf/boss004a/boss004a/",
+        "scale": "1"
+    },
+    "offset": {
+        "footX": 776.7,
+        "footY": 792.75
+    }
+}

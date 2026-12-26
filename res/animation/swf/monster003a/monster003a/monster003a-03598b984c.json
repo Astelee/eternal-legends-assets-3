@@ -1,0 +1,83 @@
+{
+  "frames" : { 
+    "Attack01_001.png" : {
+      "frame":{
+        "idx": 0,
+        "x" : 1,
+        "y" : 109,
+        "w" : 141,
+        "h" : 106
+      },
+      "sourceSize": { "w":300, "h":300 },
+      "spriteSourceSize": { "x":100, "y":104, "w":141, "h":106 }
+    }, 
+    "Attack02_001.png" : {
+      "frame":{
+        "idx": 0,
+        "x" : 135,
+        "y" : 217,
+        "w" : 116,
+        "h" : 135
+      },
+      "sourceSize": { "w":300, "h":300 },
+      "spriteSourceSize": { "x":95, "y":82, "w":116, "h":135 }
+    }, 
+    "Danny_001.png" : {
+      "frame":{
+        "idx": 0,
+        "x" : 1,
+        "y" : 217,
+        "w" : 132,
+        "h" : 123
+      },
+      "sourceSize": { "w":300, "h":300 },
+      "spriteSourceSize": { "x":84, "y":89, "w":132, "h":123 }
+    }, 
+    "Stand_001.png" : {
+      "frame":{
+        "idx": 0,
+        "x" : 129,
+        "y" : 354,
+        "w" : 123,
+        "h" : 137
+      },
+      "sourceSize": { "w":300, "h":300 },
+      "spriteSourceSize": { "x":87, "y":82, "w":123, "h":137 }
+    }, 
+    "Victory_001.png" : {
+      "frame":{
+        "idx": 0,
+        "x" : 1,
+        "y" : 342,
+        "w" : 126,
+        "h" : 138
+      },
+      "sourceSize": { "w":300, "h":300 },
+      "spriteSourceSize": { "x":87, "y":81, "w":126, "h":138 }
+    }, 
+    "Walk_001.png" : {
+      "frame":{
+        "idx": 0,
+        "x" : 1,
+        "y" : 1,
+        "w" : 188,
+        "h" : 106
+      },
+      "sourceSize": { "w":300, "h":300 },
+      "spriteSourceSize": { "x":56, "y":97, "w":188, "h":106 }
+    }
+  },
+  "meta": {
+    "image": "monster003a.png",
+    "prefix": "swf/monster003a/monster003a/",
+    "scale": "1"
+  },
+  "offset": {
+    "footX": 130,
+    "footY": 210.75,
+    "bodyX": 277,
+    "bodyY": 377.55,
+    "headX": 304,
+    "headY": 364.75
+}
+}

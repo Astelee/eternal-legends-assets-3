@@ -1,0 +1,131 @@
+{
+    "frames": {
+        "Attack01_001.png": {
+            "frame": {
+                "idx": 0,
+                "x": 1,
+                "y": 1,
+                "w": 315,
+                "h": 194
+            },
+            "sourceSize": {
+                "w": 500,
+                "h": 500
+            },
+            "spriteSourceSize": {
+                "x": 134,
+                "y": 220,
+                "w": 315,
+                "h": 194
+            }
+        },
+        "Attack02_001.png": {
+            "frame": {
+                "idx": 0,
+                "x": 220,
+                "y": 437,
+                "w": 214,
+                "h": 219
+            },
+            "sourceSize": {
+                "w": 500,
+                "h": 500
+            },
+            "spriteSourceSize": {
+                "x": 131,
+                "y": 219,
+                "w": 214,
+                "h": 219
+            }
+        },
+        "Danny_001.png": {
+            "frame": {
+                "idx": 0,
+                "x": 318,
+                "y": 1,
+                "w": 184,
+                "h": 226
+            },
+            "sourceSize": {
+                "w": 500,
+                "h": 500
+            },
+            "spriteSourceSize": {
+                "x": 164,
+                "y": 179,
+                "w": 184,
+                "h": 226
+            }
+        },
+        "Stand_001.png": {
+            "frame": {
+                "idx": 0,
+                "x": 1,
+                "y": 466,
+                "w": 217,
+                "h": 199
+            },
+            "sourceSize": {
+                "w": 500,
+                "h": 500
+            },
+            "spriteSourceSize": {
+                "x": 154,
+                "y": 209,
+                "w": 217,
+                "h": 199
+            }
+        },
+        "Victory_001.png": {
+            "frame": {
+                "idx": 0,
+                "x": 1,
+                "y": 197,
+                "w": 192,
+                "h": 267
+            },
+            "sourceSize": {
+                "w": 500,
+                "h": 500
+            },
+            "spriteSourceSize": {
+                "x": 132,
+                "y": 138,
+                "w": 192,
+                "h": 267
+            }
+        },
+        "Walk_001.png": {
+            "frame": {
+                "idx": 0,
+                "x": 195,
+                "y": 229,
+                "w": 237,
+                "h": 206
+            },
+            "sourceSize": {
+                "w": 500,
+                "h": 500
+            },
+            "spriteSourceSize": {
+                "x": 124,
+                "y": 211,
+                "w": 237,
+                "h": 206
+            }
+        }
+    },
+    "meta": {
+        "image": "010.png",
+        "prefix": "swf/010/",
+        "scale": "1"
+    },
+    "offset": {
+        "footX": 250,
+        "footY": 400,
+        "bodyX": 251,
+        "bodyY": 279,
+        "headX": 250,
+        "headY": 235
+    }
+}

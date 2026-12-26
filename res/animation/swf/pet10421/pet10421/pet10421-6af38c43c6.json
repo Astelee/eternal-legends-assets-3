@@ -1,0 +1,150 @@
+{
+    "frames": {
+        "Attack01_001.png": {
+            "frame": {
+                "idx": 0,
+                "x": 1421,
+                "y": 1,
+                "w": 304,
+                "h": 391
+            },
+            "sourceSize": {
+                "w": 510,
+                "h": 583
+            },
+            "spriteSourceSize": {
+                "x": 129,
+                "y": 145,
+                "w": 304,
+                "h": 391
+            }
+        },
+        "Attack02_001.png": {
+            "frame": {
+                "idx": 0,
+                "x": 1,
+                "y": 1,
+                "w": 379,
+                "h": 399
+            },
+            "sourceSize": {
+                "w": 510,
+                "h": 583
+            },
+            "spriteSourceSize": {
+                "x": 130,
+                "y": 5,
+                "w": 379,
+                "h": 399
+            }
+        },
+        "Danny_001.png": {
+            "frame": {
+                "idx": 0,
+                "x": 1109,
+                "y": 1,
+                "w": 310,
+                "h": 303
+            },
+            "sourceSize": {
+                "w": 510,
+                "h": 583
+            },
+            "spriteSourceSize": {
+                "x": 46,
+                "y": 209,
+                "w": 310,
+                "h": 303
+            }
+        },
+        "Failed_001.png": {
+            "frame": {
+                "idx": 0,
+                "x": 757,
+                "y": 234,
+                "w": 299,
+                "h": 167
+            },
+            "sourceSize": {
+                "w": 510,
+                "h": 583
+            },
+            "spriteSourceSize": {
+                "x": 100,
+                "y": 358,
+                "w": 299,
+                "h": 167
+            }
+        },
+        "Stand_001.png": {
+            "frame": {
+                "idx": 0,
+                "x": 382,
+                "y": 1,
+                "w": 373,
+                "h": 273
+            },
+            "sourceSize": {
+                "w": 510,
+                "h": 583
+            },
+            "spriteSourceSize": {
+                "x": 51,
+                "y": 215,
+                "w": 373,
+                "h": 273
+            }
+        },
+        "Victory_001.png": {
+            "frame": {
+                "idx": 0,
+                "x": 757,
+                "y": 1,
+                "w": 350,
+                "h": 231
+            },
+            "sourceSize": {
+                "w": 510,
+                "h": 583
+            },
+            "spriteSourceSize": {
+                "x": 62,
+                "y": 212,
+                "w": 350,
+                "h": 231
+            }
+        },
+        "Walk_001.png": {
+            "frame": {
+                "idx": 0,
+                "x": 1727,
+                "y": 1,
+                "w": 238,
+                "h": 283
+            },
+            "sourceSize": {
+                "w": 510,
+                "h": 583
+            },
+            "spriteSourceSize": {
+                "x": 88,
+                "y": 212,
+                "w": 238,
+                "h": 283
+            }
+        }
+    },
+    "meta": {
+        "image": "pet10421.png",
+        "prefix": "swf/pet10421/pet10421/",
+        "scale": "1"
+    },
+    "offset": {
+        "footX": 250,
+        "footY": 470,
+        "bodyX": 242,
+        "bodyY": 262.55,
+        "headX": 247,
+        "headY": 159.75
+    }
+}

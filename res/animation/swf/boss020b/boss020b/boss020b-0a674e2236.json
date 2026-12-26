@@ -1,0 +1,56 @@
+{
+    "frames": {
+        "Attack01_001.png": {
+            "frame": {
+                "idx": 0,
+                "x": 1,
+                "y": 1,
+                "w": 855,
+                "h": 829
+            },
+            "sourceSize": {
+                "w": 855,
+                "h": 870
+            },
+            "spriteSourceSize": {
+                "x": 0,
+                "y": 0,
+                "w": 855,
+                "h": 829
+            }
+        },
+        "Stand_001.png": {
+            "frame": {
+                "idx": 0,
+                "x": 858,
+                "y": 1,
+                "w": 626,
+                "h": 663
+            },
+            "sourceSize": {
+                "w": 855,
+                "h": 870
+            },
+            "spriteSourceSize": {
+                "x": 0,
+                "y": 166,
+                "w": 626,
+                "h": 663
+            }
+        }
+    },
+    "meta": {
+        "image": "boss020b.png",
+        "prefix": "swf/boss020b/boss020b/",
+        "scale": "1"
+    },
+    "offset": {
+        "footX": 250.6,
+        "footY": 600,
+        "bodyX": 230,
+        "bodyY": 163.05,
+        "headX": 341.6,
+        "headY": -195.54999999999995
+
+    }
+}

@@ -1,0 +1,52 @@
+{
+  "frames" : { 
+ "Stand_001.png" : {
+    "frame":{
+      "idx": 0,
+      "x" : 1,
+      "y" : 236,
+      "w" : 76,
+      "h" : 142
+    },
+    "sourceSize": { "w":526, "h":501 },
+    "spriteSourceSize": { "x":225, "y":269, "w":76, "h":142 }
+  },
+    "Attack01_001.png" : {
+      "frame":{
+        "idx": 0,
+        "x" : 1,
+        "y" : 1,
+        "w" : 111,
+        "h" : 111
+      },
+      "sourceSize": { "w":526, "h":501 },
+      "spriteSourceSize": { "x":206, "y":298, "w":111, "h":111 }
+    }, 
+    "Attack02_001.png" : {
+      "frame":{
+        "idx": 0,
+        "x" : 1,
+        "y" : 114,
+        "w" : 95,
+        "h" : 120
+      },
+      "sourceSize": { "w":526, "h":501 },
+      "spriteSourceSize": { "x":220, "y":291, "w":95, "h":120 }
+    }
+   
+  },
+  "meta": {
+    "image": "monster006a.png",
+    "prefix": "swf/monster006a/monster006a/",
+    "scale": "1"
+  }
+,
+  "offset": {
+        "footX": 260.6,
+        "footY": 400,
+        "bodyX": 242.6,
+        "bodyY": 301.55,
+        "headX": 245.6,
+        "headY": 254
+    }
+}
