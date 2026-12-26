@@ -1,0 +1,54 @@
+{
+  "frames": {
+    "0000.png": {
+      "frame": { "h": 57, "idx": 0, "w": 110, "x": 0, "y": 0 },
+      "sourceSize": { "h": 120, "w": 404 },
+      "spriteSourceSize": { "x": 292, "y": 29 }
+    },
+    "0001.png": {
+      "frame": { "h": 64, "idx": 0, "w": 167, "x": 0, "y": 58 },
+      "sourceSize": { "h": 120, "w": 404 },
+      "spriteSourceSize": { "x": 233, "y": 26 }
+    },
+    "0002.png": {
+      "frame": { "h": 65, "idx": 0, "w": 274, "x": 0, "y": 123 },
+      "sourceSize": { "h": 120, "w": 404 },
+      "spriteSourceSize": { "x": 128, "y": 25 }
+    },
+    "0003.png": {
+      "frame": { "h": 71, "idx": 0, "w": 387, "x": 168, "y": 0 },
+      "sourceSize": { "h": 120, "w": 404 },
+      "spriteSourceSize": { "x": 17, "y": 23 }
+    },
+    "0004.png": {
+      "frame": { "h": 74, "idx": 0, "w": 387, "x": 556, "y": 0 },
+      "sourceSize": { "h": 120, "w": 404 },
+      "spriteSourceSize": { "x": 17, "y": 22 }
+    },
+    "0005.png": {
+      "frame": { "h": 77, "idx": 0, "w": 383, "x": 275, "y": 75 },
+      "sourceSize": { "h": 120, "w": 404 },
+      "spriteSourceSize": { "x": 17, "y": 20 }
+    },
+    "0006.png": {
+      "frame": { "h": 77, "idx": 0, "w": 398, "x": 275, "y": 153 },
+      "sourceSize": { "h": 120, "w": 404 },
+      "spriteSourceSize": { "x": 5, "y": 20 }
+    },
+    "0007.png": {
+      "frame": { "h": 86, "idx": 0, "w": 376, "x": 0, "y": 231 },
+      "sourceSize": { "h": 120, "w": 404 },
+      "spriteSourceSize": { "x": 24, "y": 17 }
+    },
+    "0008.png": {
+      "frame": { "h": 92, "idx": 0, "w": 292, "x": 674, "y": 75 },
+      "sourceSize": { "h": 120, "w": 404 },
+      "spriteSourceSize": { "x": 110, "y": 14 }
+    }
+  },
+  "meta": {
+    "image": "pet_fire_lighting_skill02_cf.png",
+    "prefix": "skilleffect/pet_fire_lighting_skill02_cf/"
+  },
+  "offset": { "footX": 351.15, "footY": 59 }
+}

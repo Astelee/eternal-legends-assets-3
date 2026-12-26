@@ -1,0 +1,89 @@
+{
+  "frames": {
+    "0000.png": {
+      "frame": {
+        "idx": 0,
+        "x": 130,
+        "y": 96,
+        "w": 3,
+        "h": 3
+      },
+      "sourceSize": {
+        "w": 161,
+        "h": 133
+      },
+      "spriteSourceSize": {
+        "x": 0,
+        "y": 0,
+        "w": 3,
+        "h": 3
+      }
+    },
+    "0001.png": {
+      "frame": {
+        "idx": 0,
+        "x": 1,
+        "y": 1,
+        "w": 127,
+        "h": 104
+      },
+      "sourceSize": {
+        "w": 161,
+        "h": 133
+      },
+      "spriteSourceSize": {
+        "x": 23,
+        "y": 20,
+        "w": 127,
+        "h": 104
+      }
+    },
+    "0002.png": {
+      "frame": {
+        "idx": 0,
+        "x": 130,
+        "y": 1,
+        "w": 114,
+        "h": 93
+      },
+      "sourceSize": {
+        "w": 161,
+        "h": 133
+      },
+      "spriteSourceSize": {
+        "x": 29,
+        "y": 25,
+        "w": 114,
+        "h": 93
+      }
+    },
+    "0003.png": {
+      "frame": {
+        "idx": 0,
+        "x": 246,
+        "y": 1,
+        "w": 100,
+        "h": 81
+      },
+      "sourceSize": {
+        "w": 161,
+        "h": 133
+      },
+      "spriteSourceSize": {
+        "x": 35,
+        "y": 31,
+        "w": 100,
+        "h": 81
+      }
+    }
+  },
+  "meta": {
+    "image": "buff_add_patup.png",
+    "prefix": "skilleffect/buff_add_patup/",
+    "scale": "1"
+  },
+  "offset": {
+    "footX": 81.6,
+    "footY": 70.65
+  }
+}

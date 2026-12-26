@@ -1,0 +1,50 @@
+{
+  "frames": {
+    "0000.png": {
+      "frame": { "idx": 0, "x": 1, "y": 1, "w": 288, "h": 293 },
+      "sourceSize": { "w": 401, "h": 293 },
+      "spriteSourceSize": { "x": 56, "y": 0, "w": 288, "h": 293 }
+    },
+    "0001.png": {
+      "frame": { "idx": 0, "x": 291, "y": 1, "w": 254, "h": 283 },
+      "sourceSize": { "w": 401, "h": 293 },
+      "spriteSourceSize": { "x": 69, "y": 0, "w": 254, "h": 283 }
+    },
+    "0002.png": {
+      "frame": { "idx": 0, "x": 547, "y": 1, "w": 361, "h": 232 },
+      "sourceSize": { "w": 401, "h": 293 },
+      "spriteSourceSize": { "x": 28, "y": 19, "w": 361, "h": 232 }
+    },
+    "0003.png": {
+      "frame": { "idx": 0, "x": 754, "y": 235, "w": 361, "h": 230 },
+      "sourceSize": { "w": 401, "h": 293 },
+      "spriteSourceSize": { "x": 28, "y": 21, "w": 361, "h": 230 }
+    },
+    "0004.png": {
+      "frame": { "idx": 0, "x": 910, "y": 1, "w": 219, "h": 192 },
+      "sourceSize": { "w": 401, "h": 293 },
+      "spriteSourceSize": { "x": 107, "y": 44, "w": 219, "h": 192 }
+    },
+    "0005.png": {
+      "frame": { "idx": 0, "x": 261, "y": 296, "w": 240, "h": 194 },
+      "sourceSize": { "w": 401, "h": 293 },
+      "spriteSourceSize": { "x": 98, "y": 61, "w": 240, "h": 194 }
+    },
+    "0006.png": {
+      "frame": { "idx": 0, "x": 503, "y": 286, "w": 249, "h": 193 },
+      "sourceSize": { "w": 401, "h": 293 },
+      "spriteSourceSize": { "x": 94, "y": 67, "w": 249, "h": 193 }
+    },
+    "0007.png": {
+      "frame": { "idx": 0, "x": 1, "y": 296, "w": 258, "h": 194 },
+      "sourceSize": { "w": 401, "h": 293 },
+      "spriteSourceSize": { "x": 90, "y": 74, "w": 258, "h": 194 }
+    }
+  },
+  "meta": {
+    "image": "hunter_skill06_hit.png",
+    "prefix": "skilleffect/hunter_skill06_hit/",
+    "scale": "1"
+  },
+  "offset": { "footX": 201.4, "footY": 146.95 }
+}

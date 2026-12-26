@@ -1,0 +1,127 @@
+{
+  "frames": {
+    "0000.png": {
+      "frame": {
+        "idx": 0,
+        "x": 427,
+        "y": 1,
+        "w": 422,
+        "h": 75
+      },
+      "sourceSize": {
+        "w": 576,
+        "h": 123
+      },
+      "spriteSourceSize": {
+        "x": 59,
+        "y": 11,
+        "w": 422,
+        "h": 75
+      }
+    },
+    "0001.png": {
+      "frame": {
+        "idx": 0,
+        "x": 1,
+        "y": 1,
+        "w": 424,
+        "h": 100
+      },
+      "sourceSize": {
+        "w": 576,
+        "h": 123
+      },
+      "spriteSourceSize": {
+        "x": 66,
+        "y": 10,
+        "w": 424,
+        "h": 100
+      }
+    },
+    "0002.png": {
+      "frame": {
+        "idx": 0,
+        "x": 1,
+        "y": 1,
+        "w": 424,
+        "h": 100
+      },
+      "sourceSize": {
+        "w": 576,
+        "h": 123
+      },
+      "spriteSourceSize": {
+        "x": 66,
+        "y": 10,
+        "w": 424,
+        "h": 100
+      }
+    },
+    "0003.png": {
+      "frame": {
+        "idx": 0,
+        "x": 851,
+        "y": 1,
+        "w": 205,
+        "h": 86
+      },
+      "sourceSize": {
+        "w": 576,
+        "h": 123
+      },
+      "spriteSourceSize": {
+        "x": 274,
+        "y": 26,
+        "w": 205,
+        "h": 86
+      }
+    },
+    "0004.png": {
+      "frame": {
+        "idx": 0,
+        "x": 427,
+        "y": 78,
+        "w": 173,
+        "h": 19
+      },
+      "sourceSize": {
+        "w": 576,
+        "h": 123
+      },
+      "spriteSourceSize": {
+        "x": 267,
+        "y": 88,
+        "w": 173,
+        "h": 19
+      }
+    },
+    "0005.png": {
+      "frame": {
+        "idx": 0,
+        "x": 602,
+        "y": 78,
+        "w": 113,
+        "h": 15
+      },
+      "sourceSize": {
+        "w": 576,
+        "h": 123
+      },
+      "spriteSourceSize": {
+        "x": 275,
+        "y": 92,
+        "w": 113,
+        "h": 15
+      }
+    }
+  },
+  "meta": {
+    "image": "warrior_skill00_pugong.png",
+    "prefix": "skilleffect/warrior_skill00_pugong/",
+    "scale": "1"
+  },
+  "offset": {
+    "footY": 161,
+    "footX": 227.1
+  }
+}

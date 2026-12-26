@@ -1,0 +1,32 @@
+{
+  "frames": {
+    "0000.png": {
+      "frame": {
+        "idx": 0,
+        "x": 1,
+        "y": 1,
+        "w": 80,
+        "h": 130
+      },
+      "sourceSize": {
+        "w": 375,
+        "h": 375
+      },
+      "spriteSourceSize": {
+        "x": 132,
+        "y": 153,
+        "w": 80,
+        "h": 130
+      }
+    }
+  },
+  "meta": {
+    "image": "hunter_skill11_cast.png",
+    "prefix": "skilleffect/hunter_skill11_cast/",
+    "scale": "1"
+  },
+  "offset": {
+    "footY": 376.45,
+    "footX": 89.5
+  }
+}

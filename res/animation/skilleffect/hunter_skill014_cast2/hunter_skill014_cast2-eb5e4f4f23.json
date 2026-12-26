@@ -1,0 +1,89 @@
+{
+  "frames": {
+    "0000.png": {
+      "frame": {
+        "idx": 0,
+        "x": 1,
+        "y": 1,
+        "w": 303,
+        "h": 175
+      },
+      "sourceSize": {
+        "w": 630,
+        "h": 496
+      },
+      "spriteSourceSize": {
+        "x": 317,
+        "y": 238,
+        "w": 303,
+        "h": 175
+      }
+    },
+    "0001.png": {
+      "frame": {
+        "idx": 0,
+        "x": 306,
+        "y": 1,
+        "w": 516,
+        "h": 271
+      },
+      "sourceSize": {
+        "w": 630,
+        "h": 496
+      },
+      "spriteSourceSize": {
+        "x": 10,
+        "y": 92,
+        "w": 516,
+        "h": 271
+      }
+    },
+    "0002.png": {
+      "frame": {
+        "idx": 0,
+        "x": 824,
+        "y": 1,
+        "w": 581,
+        "h": 308
+      },
+      "sourceSize": {
+        "w": 630,
+        "h": 496
+      },
+      "spriteSourceSize": {
+        "x": 35,
+        "y": 118,
+        "w": 581,
+        "h": 308
+      }
+    },
+    "0003.png": {
+      "frame": {
+        "idx": 0,
+        "x": 1407,
+        "y": 1,
+        "w": 555,
+        "h": 326
+      },
+      "sourceSize": {
+        "w": 630,
+        "h": 496
+      },
+      "spriteSourceSize": {
+        "x": 75,
+        "y": 130,
+        "w": 555,
+        "h": 326
+      }
+    }
+  },
+  "meta": {
+    "image": "hunter_skill014_cast2.png",
+    "prefix": "skilleffect/hunter_skill014_cast2/",
+    "scale": "1"
+  },
+  "offset": {
+    "footX": 313.5,
+    "footY": 470.7
+  }
+}

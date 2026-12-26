@@ -1,0 +1,89 @@
+{
+  "frames": {
+    "0000.png": {
+      "frame": {
+        "idx": 0,
+        "x": 1,
+        "y": 1,
+        "w": 197,
+        "h": 245
+      },
+      "sourceSize": {
+        "w": 389,
+        "h": 348
+      },
+      "spriteSourceSize": {
+        "x": 144,
+        "y": 28,
+        "w": 197,
+        "h": 245
+      }
+    },
+    "0001.png": {
+      "frame": {
+        "idx": 0,
+        "x": 200,
+        "y": 1,
+        "w": 272,
+        "h": 258
+      },
+      "sourceSize": {
+        "w": 389,
+        "h": 348
+      },
+      "spriteSourceSize": {
+        "x": 76,
+        "y": 27,
+        "w": 272,
+        "h": 258
+      }
+    },
+    "0002.png": {
+      "frame": {
+        "idx": 0,
+        "x": 1,
+        "y": 261,
+        "w": 215,
+        "h": 267
+      },
+      "sourceSize": {
+        "w": 389,
+        "h": 348
+      },
+      "spriteSourceSize": {
+        "x": 133,
+        "y": 27,
+        "w": 215,
+        "h": 267
+      }
+    },
+    "0003.png": {
+      "frame": {
+        "idx": 0,
+        "x": 218,
+        "y": 261,
+        "w": 230,
+        "h": 276
+      },
+      "sourceSize": {
+        "w": 389,
+        "h": 348
+      },
+      "spriteSourceSize": {
+        "x": 126,
+        "y": 27,
+        "w": 230,
+        "h": 276
+      }
+    }
+  },
+  "meta": {
+    "image": "hunter_skill016_hit.png",
+    "prefix": "skilleffect/hunter_skill016_hit/",
+    "scale": "1"
+  },
+  "offset": {
+    "footX": 230.95,
+    "footY": 276
+  }
+}

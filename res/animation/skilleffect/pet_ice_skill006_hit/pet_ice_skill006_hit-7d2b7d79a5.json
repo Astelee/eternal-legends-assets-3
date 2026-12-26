@@ -1,0 +1,20 @@
+{
+  "frames": {
+    "0000.png": {
+      "frame": { "idx": 0, "x": 462, "y": 1, "w": 352, "h": 168 },
+      "sourceSize": { "w": 1513, "h": 1036 },
+      "spriteSourceSize": { "x": 1018, "y": 819, "w": 352, "h": 168 }
+    },
+    "0001.png": {
+      "frame": { "idx": 0, "x": 1, "y": 1, "w": 459, "h": 174 },
+      "sourceSize": { "w": 1513, "h": 1036 },
+      "spriteSourceSize": { "x": 914, "y": 813, "w": 459, "h": 174 }
+    }
+  },
+  "meta": {
+    "image": "pet_ice_skill006_hit.png,pet_ice_skill006_hit1.png",
+    "prefix": "skilleffect/pet_ice_skill006_hit/",
+    "scale": "1"
+  },
+  "offset": { "footY": 935.85, "footX": 560.95 }
+}

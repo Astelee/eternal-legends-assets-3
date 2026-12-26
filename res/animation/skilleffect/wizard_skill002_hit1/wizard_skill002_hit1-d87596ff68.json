@@ -1,0 +1,250 @@
+{
+  "frames": {
+    "0000.png": {
+      "frame": {
+        "h": 166,
+        "idx": 0,
+        "w": 177,
+        "x": 0,
+        "y": 0
+      },
+      "sourceSize": {
+        "h": 1247,
+        "w": 808
+      },
+      "spriteSourceSize": {
+        "x": 95,
+        "y": 867
+      }
+    },
+    "0001.png": {
+      "frame": {
+        "h": 856,
+        "idx": 0,
+        "w": 291,
+        "x": 178,
+        "y": 0
+      },
+      "sourceSize": {
+        "h": 1247,
+        "w": 808
+      },
+      "spriteSourceSize": {
+        "x": 75,
+        "y": 317
+      }
+    },
+    "0002.png": {
+      "frame": {
+        "h": 944,
+        "idx": 0,
+        "w": 317,
+        "x": 0,
+        "y": 857
+      },
+      "sourceSize": {
+        "h": 1247,
+        "w": 808
+      },
+      "spriteSourceSize": {
+        "x": 66,
+        "y": 232
+      }
+    },
+    "0003.png": {
+      "frame": {
+        "h": 939,
+        "idx": 0,
+        "w": 442,
+        "x": 318,
+        "y": 857
+      },
+      "sourceSize": {
+        "h": 1247,
+        "w": 808
+      },
+      "spriteSourceSize": {
+        "x": 58,
+        "y": 232
+      }
+    },
+    "0004.png": {
+      "frame": {
+        "h": 938,
+        "idx": 0,
+        "w": 603,
+        "x": 761,
+        "y": 0
+      },
+      "sourceSize": {
+        "h": 1247,
+        "w": 808
+      },
+      "spriteSourceSize": {
+        "x": 49,
+        "y": 232
+      }
+    },
+    "0005.png": {
+      "frame": {
+        "h": 941,
+        "idx": 0,
+        "w": 591,
+        "x": 1365,
+        "y": 0
+      },
+      "sourceSize": {
+        "h": 1247,
+        "w": 808
+      },
+      "spriteSourceSize": {
+        "x": 76,
+        "y": 232
+      }
+    },
+    "0006.png": {
+      "frame": {
+        "h": 918,
+        "idx": 0,
+        "w": 651,
+        "x": 761,
+        "y": 942
+      },
+      "sourceSize": {
+        "h": 1247,
+        "w": 808
+      },
+      "spriteSourceSize": {
+        "x": 74,
+        "y": 232
+      }
+    },
+    "0007.png": {
+      "frame": {
+        "h": 922,
+        "idx": 1,
+        "w": 666,
+        "x": 0,
+        "y": 0
+      },
+      "sourceSize": {
+        "h": 1247,
+        "w": 808
+      },
+      "spriteSourceSize": {
+        "x": 74,
+        "y": 232
+      }
+    },
+    "0008.png": {
+      "frame": {
+        "h": 852,
+        "idx": 1,
+        "w": 631,
+        "x": 0,
+        "y": 923
+      },
+      "sourceSize": {
+        "h": 1247,
+        "w": 808
+      },
+      "spriteSourceSize": {
+        "x": 117,
+        "y": 296
+      }
+    },
+    "0009.png": {
+      "frame": {
+        "h": 852,
+        "idx": 1,
+        "w": 554,
+        "x": 632,
+        "y": 923
+      },
+      "sourceSize": {
+        "h": 1247,
+        "w": 808
+      },
+      "spriteSourceSize": {
+        "x": 203,
+        "y": 296
+      }
+    },
+    "0010.png": {
+      "frame": {
+        "h": 854,
+        "idx": 1,
+        "w": 463,
+        "x": 667,
+        "y": 0
+      },
+      "sourceSize": {
+        "h": 1247,
+        "w": 808
+      },
+      "spriteSourceSize": {
+        "x": 302,
+        "y": 296
+      }
+    },
+    "0011.png": {
+      "frame": {
+        "h": 833,
+        "idx": 1,
+        "w": 387,
+        "x": 1131,
+        "y": 0
+      },
+      "sourceSize": {
+        "h": 1247,
+        "w": 808
+      },
+      "spriteSourceSize": {
+        "x": 345,
+        "y": 296
+      }
+    },
+    "0012.png": {
+      "frame": {
+        "h": 714,
+        "idx": 1,
+        "w": 232,
+        "x": 1187,
+        "y": 834
+      },
+      "sourceSize": {
+        "h": 1247,
+        "w": 808
+      },
+      "spriteSourceSize": {
+        "x": 508,
+        "y": 405
+      }
+    },
+    "0013.png": {
+      "frame": {
+        "h": 708,
+        "idx": 1,
+        "w": 201,
+        "x": 1420,
+        "y": 834
+      },
+      "sourceSize": {
+        "h": 1247,
+        "w": 808
+      },
+      "spriteSourceSize": {
+        "x": 541,
+        "y": 405
+      }
+    }
+  },
+  "meta": {
+    "image": "wizard_skill002_hit1.png,wizard_skill002_hit11.png",
+    "prefix": "skilleffect/wizard_skill002_hit1/"
+  },
+  "offset": {
+    "footY": 1057.05,
+    "footX": 394.4
+  }
+}

@@ -1,0 +1,135 @@
+{
+  "frames": {
+    "0000.png": {
+      "frame": { "idx": 0, "x": 443, "y": 738, "w": 202, "h": 174 },
+      "sourceSize": { "w": 332, "h": 376 },
+      "spriteSourceSize": { "x": 66, "y": 94, "w": 202, "h": 174 }
+    },
+    "0001.png": {
+      "frame": { "idx": 0, "x": 443, "y": 738, "w": 202, "h": 174 },
+      "sourceSize": { "w": 332, "h": 376 },
+      "spriteSourceSize": { "x": 66, "y": 94, "w": 202, "h": 174 }
+    },
+    "0002.png": {
+      "frame": { "idx": 0, "x": 1, "y": 738, "w": 219, "h": 210 },
+      "sourceSize": { "w": 332, "h": 376 },
+      "spriteSourceSize": { "x": 66, "y": 77, "w": 219, "h": 210 }
+    },
+    "0003.png": {
+      "frame": { "idx": 0, "x": 222, "y": 738, "w": 219, "h": 210 },
+      "sourceSize": { "w": 332, "h": 376 },
+      "spriteSourceSize": { "x": 66, "y": 77, "w": 219, "h": 210 }
+    },
+    "0004.png": {
+      "frame": { "idx": 0, "x": 647, "y": 705, "w": 241, "h": 232 },
+      "sourceSize": { "w": 332, "h": 376 },
+      "spriteSourceSize": { "x": 40, "y": 70, "w": 241, "h": 232 }
+    },
+    "0005.png": {
+      "frame": { "idx": 0, "x": 1546, "y": 639, "w": 262, "h": 280 },
+      "sourceSize": { "w": 332, "h": 376 },
+      "spriteSourceSize": { "x": 19, "y": 70, "w": 262, "h": 280 }
+    },
+    "0006.png": {
+      "frame": { "idx": 0, "x": 1275, "y": 677, "w": 269, "h": 255 },
+      "sourceSize": { "w": 332, "h": 376 },
+      "spriteSourceSize": { "x": 19, "y": 95, "w": 269, "h": 255 }
+    },
+    "0007.png": {
+      "frame": { "idx": 0, "x": 1, "y": 372, "w": 271, "h": 364 },
+      "sourceSize": { "w": 332, "h": 376 },
+      "spriteSourceSize": { "x": 44, "y": 0, "w": 271, "h": 364 }
+    },
+    "0008.png": {
+      "frame": { "idx": 0, "x": 274, "y": 372, "w": 265, "h": 364 },
+      "sourceSize": { "w": 332, "h": 376 },
+      "spriteSourceSize": { "x": 50, "y": 0, "w": 265, "h": 364 }
+    },
+    "0009.png": {
+      "frame": { "idx": 0, "x": 890, "y": 677, "w": 204, "h": 275 },
+      "sourceSize": { "w": 332, "h": 376 },
+      "spriteSourceSize": { "x": 80, "y": 51, "w": 204, "h": 275 }
+    },
+    "0010.png": {
+      "frame": { "idx": 0, "x": 1096, "y": 677, "w": 177, "h": 263 },
+      "sourceSize": { "w": 332, "h": 376 },
+      "spriteSourceSize": { "x": 89, "y": 51, "w": 177, "h": 263 }
+    },
+    "0011.png": {
+      "frame": { "idx": 0, "x": 1810, "y": 807, "w": 132, "h": 142 },
+      "sourceSize": { "w": 332, "h": 376 },
+      "spriteSourceSize": { "x": 104, "y": 123, "w": 132, "h": 142 }
+    },
+    "0012.png": {
+      "frame": { "idx": 0, "x": 1810, "y": 587, "w": 211, "h": 218 },
+      "sourceSize": { "w": 332, "h": 376 },
+      "spriteSourceSize": { "x": 63, "y": 98, "w": 211, "h": 218 }
+    },
+    "0013.png": {
+      "frame": { "idx": 0, "x": 308, "y": 1, "w": 265, "h": 364 },
+      "sourceSize": { "w": 332, "h": 376 },
+      "spriteSourceSize": { "x": 50, "y": 0, "w": 265, "h": 364 }
+    },
+    "0014.png": {
+      "frame": { "idx": 0, "x": 1, "y": 1, "w": 305, "h": 369 },
+      "sourceSize": { "w": 332, "h": 376 },
+      "spriteSourceSize": { "x": 10, "y": 0, "w": 305, "h": 369 }
+    },
+    "0015.png": {
+      "frame": { "idx": 0, "x": 1149, "y": 1, "w": 298, "h": 318 },
+      "sourceSize": { "w": 332, "h": 376 },
+      "spriteSourceSize": { "x": 10, "y": 51, "w": 298, "h": 318 }
+    },
+    "0016.png": {
+      "frame": { "idx": 0, "x": 1402, "y": 321, "w": 261, "h": 316 },
+      "sourceSize": { "w": 332, "h": 376 },
+      "spriteSourceSize": { "x": 45, "y": 40, "w": 261, "h": 316 }
+    },
+    "0017.png": {
+      "frame": { "idx": 0, "x": 1449, "y": 1, "w": 261, "h": 316 },
+      "sourceSize": { "w": 332, "h": 376 },
+      "spriteSourceSize": { "x": 45, "y": 40, "w": 261, "h": 316 }
+    },
+    "0018.png": {
+      "frame": { "idx": 0, "x": 1712, "y": 1, "w": 294, "h": 291 },
+      "sourceSize": { "w": 332, "h": 376 },
+      "spriteSourceSize": { "x": 38, "y": 43, "w": 294, "h": 291 }
+    },
+    "0019.png": {
+      "frame": { "idx": 0, "x": 1712, "y": 294, "w": 294, "h": 291 },
+      "sourceSize": { "w": 332, "h": 376 },
+      "spriteSourceSize": { "x": 38, "y": 43, "w": 294, "h": 291 }
+    },
+    "0020.png": {
+      "frame": { "idx": 0, "x": 541, "y": 367, "w": 285, "h": 336 },
+      "sourceSize": { "w": 332, "h": 376 },
+      "spriteSourceSize": { "x": 7, "y": 20, "w": 285, "h": 336 }
+    },
+    "0021.png": {
+      "frame": { "idx": 0, "x": 575, "y": 1, "w": 285, "h": 336 },
+      "sourceSize": { "w": 332, "h": 376 },
+      "spriteSourceSize": { "x": 7, "y": 20, "w": 285, "h": 336 }
+    },
+    "0022.png": {
+      "frame": { "idx": 0, "x": 828, "y": 339, "w": 285, "h": 336 },
+      "sourceSize": { "w": 332, "h": 376 },
+      "spriteSourceSize": { "x": 7, "y": 20, "w": 285, "h": 336 }
+    },
+    "0023.png": {
+      "frame": { "idx": 0, "x": 862, "y": 1, "w": 285, "h": 336 },
+      "sourceSize": { "w": 332, "h": 376 },
+      "spriteSourceSize": { "x": 7, "y": 20, "w": 285, "h": 336 }
+    },
+    "0024.png": {
+      "frame": { "idx": 0, "x": 1115, "y": 339, "w": 285, "h": 336 },
+      "sourceSize": { "w": 332, "h": 376 },
+      "spriteSourceSize": { "x": 7, "y": 20, "w": 285, "h": 336 }
+    }
+  },
+  "meta": {
+    "image": "pet_ice_skill008.png",
+    "prefix": "skilleffect/pet_ice_skill008/",
+    "scale": "1"
+  },
+  "offset": { "footX": 162.7, "footY": 313 }
+}

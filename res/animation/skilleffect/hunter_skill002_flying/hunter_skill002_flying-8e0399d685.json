@@ -1,0 +1,123 @@
+{
+  "frames": {
+    "0000.png": {
+      "frame": {
+        "idx": 0,
+        "x": 687,
+        "y": 1,
+        "w": 225,
+        "h": 89
+      },
+      "sourceSize": {
+        "w": 988,
+        "h": 124
+      },
+      "spriteSourceSize": {
+        "x": 15,
+        "y": 21,
+        "w": 225,
+        "h": 89
+      }
+    },
+    "0001.png": {
+      "frame": {
+        "idx": 0,
+        "x": 1,
+        "y": 112,
+        "w": 609,
+        "h": 119
+      },
+      "sourceSize": {
+        "w": 988,
+        "h": 124
+      },
+      "spriteSourceSize": {
+        "x": 0,
+        "y": 3,
+        "w": 609,
+        "h": 119
+      }
+    },
+    "0002.png": {
+      "frame": {
+        "idx": 0,
+        "x": 1,
+        "y": 1,
+        "w": 684,
+        "h": 109
+      },
+      "sourceSize": {
+        "w": 988,
+        "h": 124
+      },
+      "spriteSourceSize": {
+        "x": 43,
+        "y": 7,
+        "w": 684,
+        "h": 109
+      }
+    },
+    "0003.png": {
+      "frame": {
+        "idx": 0,
+        "x": 612,
+        "y": 112,
+        "w": 602,
+        "h": 92
+      },
+      "sourceSize": {
+        "w": 988,
+        "h": 124
+      },
+      "spriteSourceSize": {
+        "x": 172,
+        "y": 14,
+        "w": 602,
+        "h": 92
+      }
+    },
+    "0004.png": {
+      "frame": {
+        "idx": 0,
+        "x": 612,
+        "y": 206,
+        "w": 602,
+        "h": 36
+      },
+      "sourceSize": {
+        "w": 988,
+        "h": 124
+      },
+      "spriteSourceSize": {
+        "x": 250,
+        "y": 42,
+        "w": 602,
+        "h": 36
+      }
+    },
+    "0005.png": {
+      "frame": {
+        "idx": 0,
+        "x": 1,
+        "y": 233,
+        "w": 587,
+        "h": 18
+      },
+      "sourceSize": {
+        "w": 988,
+        "h": 124
+      },
+      "spriteSourceSize": {
+        "x": 401,
+        "y": 51,
+        "w": 587,
+        "h": 18
+      }
+    }
+  },
+  "meta": {
+    "image": "hunter_skill002_flying.png",
+    "prefix": "skilleffect/hunter_skill002_flying/",
+    "scale": "1"
+  }
+}

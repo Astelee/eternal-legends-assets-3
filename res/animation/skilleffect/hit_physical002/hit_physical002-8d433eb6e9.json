@@ -1,0 +1,108 @@
+{
+    "frames": {
+        "0000.png": {
+            "frame": {
+                "idx": 0,
+                "x": 260,
+                "y": 1,
+                "w": 244,
+                "h": 121
+            },
+            "sourceSize": {
+                "w": 271,
+                "h": 130
+            },
+            "spriteSourceSize": {
+                "x": 13,
+                "y": 5,
+                "w": 244,
+                "h": 121
+            }
+        },
+        "0002.png": {
+            "frame": {
+                "idx": 0,
+                "x": 878,
+                "y": 1,
+                "w": 153,
+                "h": 68
+            },
+            "sourceSize": {
+                "w": 271,
+                "h": 130
+            },
+            "spriteSourceSize": {
+                "x": 59,
+                "y": 43,
+                "w": 153,
+                "h": 68
+            }
+        },
+        "0003.png": {
+            "frame": {
+                "idx": 0,
+                "x": 719,
+                "y": 1,
+                "w": 157,
+                "h": 86
+            },
+            "sourceSize": {
+                "w": 271,
+                "h": 130
+            },
+            "spriteSourceSize": {
+                "x": 55,
+                "y": 25,
+                "w": 157,
+                "h": 86
+            }
+        },
+        "0004.png": {
+            "frame": {
+                "idx": 0,
+                "x": 506,
+                "y": 1,
+                "w": 211,
+                "h": 108
+            },
+            "sourceSize": {
+                "w": 271,
+                "h": 130
+            },
+            "spriteSourceSize": {
+                "x": 28,
+                "y": 10,
+                "w": 211,
+                "h": 108
+            }
+        },
+        "0005.png": {
+            "frame": {
+                "idx": 0,
+                "x": 1,
+                "y": 1,
+                "w": 257,
+                "h": 126
+            },
+            "sourceSize": {
+                "w": 271,
+                "h": 130
+            },
+            "spriteSourceSize": {
+                "x": 6,
+                "y": 1,
+                "w": 257,
+                "h": 126
+            }
+        }
+    },
+    "meta": {
+        "image": "hit_physical002.png",
+        "prefix": "hit_physical002/",
+        "scale": "1"
+    },
+    "offset": {
+        "footY": 84,
+        "footX": 132.95
+    }
+}

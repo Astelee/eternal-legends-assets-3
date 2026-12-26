@@ -1,0 +1,127 @@
+{
+  "frames": {
+    "0000.png": {
+      "frame": {
+        "idx": 0,
+        "x": 312,
+        "y": 408,
+        "w": 137,
+        "h": 60
+      },
+      "sourceSize": {
+        "w": 551,
+        "h": 704
+      },
+      "spriteSourceSize": {
+        "x": 147,
+        "y": 376,
+        "w": 137,
+        "h": 60
+      }
+    },
+    "0001.png": {
+      "frame": {
+        "idx": 0,
+        "x": 1,
+        "y": 408,
+        "w": 309,
+        "h": 262
+      },
+      "sourceSize": {
+        "w": 551,
+        "h": 704
+      },
+      "spriteSourceSize": {
+        "x": 186,
+        "y": 245,
+        "w": 309,
+        "h": 262
+      }
+    },
+    "0002.png": {
+      "frame": {
+        "idx": 0,
+        "x": 1,
+        "y": 1,
+        "w": 508,
+        "h": 405
+      },
+      "sourceSize": {
+        "w": 551,
+        "h": 704
+      },
+      "spriteSourceSize": {
+        "x": 0,
+        "y": 227,
+        "w": 508,
+        "h": 405
+      }
+    },
+    "0007.png": {
+      "frame": {
+        "idx": 0,
+        "x": 511,
+        "y": 1,
+        "w": 215,
+        "h": 588
+      },
+      "sourceSize": {
+        "w": 551,
+        "h": 704
+      },
+      "spriteSourceSize": {
+        "x": 336,
+        "y": 0,
+        "w": 215,
+        "h": 588
+      }
+    },
+    "0008.png": {
+      "frame": {
+        "idx": 0,
+        "x": 511,
+        "y": 1,
+        "w": 215,
+        "h": 588
+      },
+      "sourceSize": {
+        "w": 551,
+        "h": 704
+      },
+      "spriteSourceSize": {
+        "x": 336,
+        "y": 0,
+        "w": 215,
+        "h": 588
+      }
+    },
+    "0009.png": {
+      "frame": {
+        "idx": 0,
+        "x": 511,
+        "y": 1,
+        "w": 215,
+        "h": 588
+      },
+      "sourceSize": {
+        "w": 551,
+        "h": 704
+      },
+      "spriteSourceSize": {
+        "x": 336,
+        "y": 0,
+        "w": 215,
+        "h": 588
+      }
+    }
+  },
+  "meta": {
+    "image": "warrior_skill001_cast.png",
+    "prefix": "skilleffect/warrior_skill001_cast/",
+    "scale": "1"
+  },
+  "offset": {
+    "footY": 529.95,
+    "footX": 293.1
+  }
+}

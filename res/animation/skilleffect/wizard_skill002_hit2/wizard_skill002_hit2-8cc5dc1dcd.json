@@ -1,0 +1,89 @@
+{
+  "frames": {
+    "0000.png": {
+      "frame": {
+        "idx": 0,
+        "x": 1,
+        "y": 1,
+        "w": 225,
+        "h": 147
+      },
+      "sourceSize": {
+        "w": 703,
+        "h": 334
+      },
+      "spriteSourceSize": {
+        "x": 11,
+        "y": 21,
+        "w": 225,
+        "h": 147
+      }
+    },
+    "0001.png": {
+      "frame": {
+        "idx": 0,
+        "x": 228,
+        "y": 1,
+        "w": 320,
+        "h": 287
+      },
+      "sourceSize": {
+        "w": 703,
+        "h": 334
+      },
+      "spriteSourceSize": {
+        "x": 11,
+        "y": 21,
+        "w": 320,
+        "h": 287
+      }
+    },
+    "0002.png": {
+      "frame": {
+        "idx": 0,
+        "x": 228,
+        "y": 1,
+        "w": 320,
+        "h": 287
+      },
+      "sourceSize": {
+        "w": 703,
+        "h": 334
+      },
+      "spriteSourceSize": {
+        "x": 11,
+        "y": 21,
+        "w": 320,
+        "h": 287
+      }
+    },
+    "0003.png": {
+      "frame": {
+        "idx": 0,
+        "x": 550,
+        "y": 1,
+        "w": 453,
+        "h": 288
+      },
+      "sourceSize": {
+        "w": 703,
+        "h": 334
+      },
+      "spriteSourceSize": {
+        "x": 11,
+        "y": 20,
+        "w": 453,
+        "h": 288
+      }
+    }
+  },
+  "meta": {
+    "image": "wizard_skill002_hit2.png",
+    "prefix": "skilleffect/wizard_skill002_hit2/",
+    "scale": "1"
+  },
+  "offset": {
+    "footY": 200.75,
+    "footX": 346.45
+  }
+}

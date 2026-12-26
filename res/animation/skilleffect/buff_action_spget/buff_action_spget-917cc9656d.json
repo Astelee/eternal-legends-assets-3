@@ -1,0 +1,184 @@
+{
+  "frames": {
+    "0000.png": {
+      "frame": {
+        "idx": 0,
+        "x": 550,
+        "y": 1,
+        "w": 192,
+        "h": 284
+      },
+      "sourceSize": {
+        "w": 395,
+        "h": 405
+      },
+      "spriteSourceSize": {
+        "x": 104,
+        "y": 85,
+        "w": 192,
+        "h": 284
+      }
+    },
+    "0001.png": {
+      "frame": {
+        "idx": 0,
+        "x": 259,
+        "y": 672,
+        "w": 247,
+        "h": 316
+      },
+      "sourceSize": {
+        "w": 395,
+        "h": 405
+      },
+      "spriteSourceSize": {
+        "x": 76,
+        "y": 57,
+        "w": 247,
+        "h": 316
+      }
+    },
+    "0002.png": {
+      "frame": {
+        "idx": 0,
+        "x": 1,
+        "y": 339,
+        "w": 285,
+        "h": 331
+      },
+      "sourceSize": {
+        "w": 395,
+        "h": 405
+      },
+      "spriteSourceSize": {
+        "x": 54,
+        "y": 46,
+        "w": 285,
+        "h": 331
+      }
+    },
+    "0003.png": {
+      "frame": {
+        "idx": 0,
+        "x": 1,
+        "y": 1,
+        "w": 323,
+        "h": 336
+      },
+      "sourceSize": {
+        "w": 395,
+        "h": 405
+      },
+      "spriteSourceSize": {
+        "x": 38,
+        "y": 45,
+        "w": 323,
+        "h": 336
+      }
+    },
+    "0004.png": {
+      "frame": {
+        "idx": 0,
+        "x": 1,
+        "y": 672,
+        "w": 256,
+        "h": 334
+      },
+      "sourceSize": {
+        "w": 395,
+        "h": 405
+      },
+      "spriteSourceSize": {
+        "x": 71,
+        "y": 47,
+        "w": 256,
+        "h": 334
+      }
+    },
+    "0005.png": {
+      "frame": {
+        "idx": 0,
+        "x": 288,
+        "y": 339,
+        "w": 228,
+        "h": 331
+      },
+      "sourceSize": {
+        "w": 395,
+        "h": 405
+      },
+      "spriteSourceSize": {
+        "x": 76,
+        "y": 51,
+        "w": 228,
+        "h": 331
+      }
+    },
+    "0006.png": {
+      "frame": {
+        "idx": 0,
+        "x": 508,
+        "y": 672,
+        "w": 226,
+        "h": 334
+      },
+      "sourceSize": {
+        "w": 395,
+        "h": 405
+      },
+      "spriteSourceSize": {
+        "x": 80,
+        "y": 55,
+        "w": 226,
+        "h": 334
+      }
+    },
+    "0007.png": {
+      "frame": {
+        "idx": 0,
+        "x": 326,
+        "y": 1,
+        "w": 222,
+        "h": 330
+      },
+      "sourceSize": {
+        "w": 395,
+        "h": 405
+      },
+      "spriteSourceSize": {
+        "x": 85,
+        "y": 59,
+        "w": 222,
+        "h": 330
+      }
+    },
+    "0008.png": {
+      "frame": {
+        "idx": 0,
+        "x": 518,
+        "y": 333,
+        "w": 216,
+        "h": 327
+      },
+      "sourceSize": {
+        "w": 395,
+        "h": 405
+      },
+      "spriteSourceSize": {
+        "x": 91,
+        "y": 64,
+        "w": 216,
+        "h": 327
+      }
+    }
+  },
+  "meta": {
+    "image": "buff_action_spget.png",
+    "prefix": "skilleffect/buff_action_spget/",
+    "scale": "1"
+  },
+  "offset": {
+    "footX": 198,
+    "footY": 404.7
+  }
+}

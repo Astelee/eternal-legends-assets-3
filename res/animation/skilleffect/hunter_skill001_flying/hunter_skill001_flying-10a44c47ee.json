@@ -1,0 +1,146 @@
+{
+  "frames": {
+    "0000.png": {
+      "frame": {
+        "idx": 0,
+        "x": 1499,
+        "y": 166,
+        "w": 435,
+        "h": 169
+      },
+      "sourceSize": {
+        "w": 1328,
+        "h": 172
+      },
+      "spriteSourceSize": {
+        "x": 132,
+        "y": 3,
+        "w": 435,
+        "h": 169
+      }
+    },
+    "0001.png": {
+      "frame": {
+        "idx": 0,
+        "x": 967,
+        "y": 1,
+        "w": 835,
+        "h": 163
+      },
+      "sourceSize": {
+        "w": 1328,
+        "h": 172
+      },
+      "spriteSourceSize": {
+        "x": 0,
+        "y": 4,
+        "w": 835,
+        "h": 163
+      }
+    },
+    "0002.png": {
+      "frame": {
+        "idx": 0,
+        "x": 1,
+        "y": 1,
+        "w": 964,
+        "h": 146
+      },
+      "sourceSize": {
+        "w": 1328,
+        "h": 172
+      },
+      "spriteSourceSize": {
+        "x": 38,
+        "y": 21,
+        "w": 964,
+        "h": 146
+      }
+    },
+    "0003.png": {
+      "frame": {
+        "idx": 0,
+        "x": 1,
+        "y": 149,
+        "w": 893,
+        "h": 146
+      },
+      "sourceSize": {
+        "w": 1328,
+        "h": 172
+      },
+      "spriteSourceSize": {
+        "x": 191,
+        "y": 25,
+        "w": 893,
+        "h": 146
+      }
+    },
+    "0004.png": {
+      "frame": {
+        "idx": 0,
+        "x": 1,
+        "y": 297,
+        "w": 747,
+        "h": 90
+      },
+      "sourceSize": {
+        "w": 1328,
+        "h": 172
+      },
+      "spriteSourceSize": {
+        "x": 444,
+        "y": 46,
+        "w": 747,
+        "h": 90
+      }
+    },
+    "0005.png": {
+      "frame": {
+        "idx": 0,
+        "x": 750,
+        "y": 297,
+        "w": 747,
+        "h": 41
+      },
+      "sourceSize": {
+        "w": 1328,
+        "h": 172
+      },
+      "spriteSourceSize": {
+        "x": 581,
+        "y": 71,
+        "w": 747,
+        "h": 41
+      }
+    },
+    "0006.png": {
+      "frame": {
+        "idx": 0,
+        "x": 750,
+        "y": 340,
+        "w": 638,
+        "h": 41
+      },
+      "sourceSize": {
+        "w": 1328,
+        "h": 172
+      },
+      "spriteSourceSize": {
+        "x": 690,
+        "y": 71,
+        "w": 638,
+        "h": 41
+      }
+    }
+  },
+  "meta": {
+    "image": "hunter_skill001_flying.png",
+    "prefix": "skilleffect/hunter_skill001_flying/",
+    "scale": "1"
+  },
+  "offset": {
+    "footY": 89.2,
+    "footX": 296.35
+  }
+}

@@ -1,0 +1,70 @@
+{
+  "frames": {
+    "0000.png": {
+      "frame": {
+        "idx": 0,
+        "x": 1,
+        "y": 575,
+        "w": 625,
+        "h": 232
+      },
+      "sourceSize": {
+        "w": 835,
+        "h": 285
+      },
+      "spriteSourceSize": {
+        "x": 210,
+        "y": 42,
+        "w": 625,
+        "h": 232
+      }
+    },
+    "0001.png": {
+      "frame": {
+        "idx": 0,
+        "x": 1,
+        "y": 1,
+        "w": 778,
+        "h": 285
+      },
+      "sourceSize": {
+        "w": 835,
+        "h": 285
+      },
+      "spriteSourceSize": {
+        "x": 0,
+        "y": 0,
+        "w": 778,
+        "h": 285
+      }
+    },
+    "0002.png": {
+      "frame": {
+        "idx": 0,
+        "x": 1,
+        "y": 288,
+        "w": 720,
+        "h": 285
+      },
+      "sourceSize": {
+        "w": 835,
+        "h": 285
+      },
+      "spriteSourceSize": {
+        "x": 0,
+        "y": 0,
+        "w": 720,
+        "h": 285
+      }
+    }
+  },
+  "meta": {
+    "image": "warrior_skill002_flying.png",
+    "prefix": "skilleffect/warrior_skill002_flying/",
+    "scale": "1"
+  },
+  "offset": {
+    "footY": 236.2,
+    "footX": 40.5
+  }
+}

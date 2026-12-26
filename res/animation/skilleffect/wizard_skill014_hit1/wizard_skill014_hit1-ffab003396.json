@@ -1,0 +1,146 @@
+{
+  "frames": {
+    "0000.png": {
+      "frame": {
+        "idx": 0,
+        "x": 1612,
+        "y": 323,
+        "w": 65,
+        "h": 159
+      },
+      "sourceSize": {
+        "w": 759,
+        "h": 880
+      },
+      "spriteSourceSize": {
+        "x": 327,
+        "y": 63,
+        "w": 65,
+        "h": 159
+      }
+    },
+    "0001.png": {
+      "frame": {
+        "idx": 0,
+        "x": 1612,
+        "y": 1,
+        "w": 98,
+        "h": 320
+      },
+      "sourceSize": {
+        "w": 759,
+        "h": 880
+      },
+      "spriteSourceSize": {
+        "x": 302,
+        "y": 65,
+        "w": 98,
+        "h": 320
+      }
+    },
+    "0002.png": {
+      "frame": {
+        "idx": 0,
+        "x": 1509,
+        "y": 1,
+        "w": 101,
+        "h": 540
+      },
+      "sourceSize": {
+        "w": 759,
+        "h": 880
+      },
+      "spriteSourceSize": {
+        "x": 313,
+        "y": 56,
+        "w": 101,
+        "h": 540
+      }
+    },
+    "0003.png": {
+      "frame": {
+        "idx": 0,
+        "x": 779,
+        "y": 1,
+        "w": 354,
+        "h": 682
+      },
+      "sourceSize": {
+        "w": 759,
+        "h": 880
+      },
+      "spriteSourceSize": {
+        "x": 115,
+        "y": 20,
+        "w": 354,
+        "h": 682
+      }
+    },
+    "0004.png": {
+      "frame": {
+        "idx": 0,
+        "x": 447,
+        "y": 1,
+        "w": 330,
+        "h": 693
+      },
+      "sourceSize": {
+        "w": 759,
+        "h": 880
+      },
+      "spriteSourceSize": {
+        "x": 115,
+        "y": 20,
+        "w": 330,
+        "h": 693
+      }
+    },
+    "0005.png": {
+      "frame": {
+        "idx": 0,
+        "x": 1135,
+        "y": 1,
+        "w": 372,
+        "h": 655
+      },
+      "sourceSize": {
+        "w": 759,
+        "h": 880
+      },
+      "spriteSourceSize": {
+        "x": 103,
+        "y": 20,
+        "w": 372,
+        "h": 655
+      }
+    },
+    "0006.png": {
+      "frame": {
+        "idx": 0,
+        "x": 1,
+        "y": 1,
+        "w": 444,
+        "h": 697
+      },
+      "sourceSize": {
+        "w": 759,
+        "h": 880
+      },
+      "spriteSourceSize": {
+        "x": 103,
+        "y": 20,
+        "w": 444,
+        "h": 697
+      }
+    }
+  },
+  "meta": {
+    "image": "wizard_skill014_hit1.png",
+    "prefix": "skilleffect/wizard_skill014_hit1/",
+    "scale": "1"
+  },
+  "offset": {
+    "footX": 386.05,
+    "footY": 643.15
+  }
+}

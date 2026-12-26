@@ -1,0 +1,51 @@
+{
+  "frames": {
+    "0000.png": {
+      "frame": {
+        "idx": 0,
+        "x": 1202,
+        "y": 1,
+        "w": 814,
+        "h": 293
+      },
+      "sourceSize": {
+        "w": 1200,
+        "h": 293
+      },
+      "spriteSourceSize": {
+        "x": 19,
+        "y": 0,
+        "w": 814,
+        "h": 293
+      }
+    },
+    "0001.png": {
+      "frame": {
+        "idx": 0,
+        "x": 1,
+        "y": 1,
+        "w": 1199,
+        "h": 293
+      },
+      "sourceSize": {
+        "w": 1200,
+        "h": 293
+      },
+      "spriteSourceSize": {
+        "x": 1,
+        "y": 0,
+        "w": 1199,
+        "h": 293
+      }
+    }
+  },
+  "meta": {
+    "image": "hunter_skill07.png",
+    "prefix": "skilleffect/hunter_skill07/",
+    "scale": "1"
+  },
+  "offset": {
+    "footY": 225,
+    "footX": 235
+  }
+}

@@ -1,0 +1,50 @@
+{
+  "frames": {
+    "0000.png": {
+      "frame": { "idx": 0, "x": 344, "y": 136, "w": 63, "h": 18 },
+      "sourceSize": { "w": 664, "h": 326 },
+      "spriteSourceSize": { "x": 201, "y": 156, "w": 63, "h": 18 }
+    },
+    "0001.png": {
+      "frame": { "idx": 0, "x": 1, "y": 136, "w": 341, "h": 68 },
+      "sourceSize": { "w": 664, "h": 326 },
+      "spriteSourceSize": { "x": 151, "y": 129, "w": 341, "h": 68 }
+    },
+    "0002.png": {
+      "frame": { "idx": 0, "x": 1, "y": 1, "w": 441, "h": 133 },
+      "sourceSize": { "w": 664, "h": 326 },
+      "spriteSourceSize": { "x": 100, "y": 96, "w": 441, "h": 133 }
+    },
+    "0003.png": {
+      "frame": { "idx": 0, "x": 805, "y": 1, "w": 354, "h": 211 },
+      "sourceSize": { "w": 664, "h": 326 },
+      "spriteSourceSize": { "x": 208, "y": 31, "w": 354, "h": 211 }
+    },
+    "0004.png": {
+      "frame": { "idx": 0, "x": 444, "y": 1, "w": 359, "h": 214 },
+      "sourceSize": { "w": 664, "h": 326 },
+      "spriteSourceSize": { "x": 237, "y": 29, "w": 359, "h": 214 }
+    },
+    "0005.png": {
+      "frame": { "idx": 0, "x": 1590, "y": 1, "w": 208, "h": 218 },
+      "sourceSize": { "w": 664, "h": 326 },
+      "spriteSourceSize": { "x": 238, "y": 26, "w": 208, "h": 218 }
+    },
+    "0006.png": {
+      "frame": { "idx": 0, "x": 1376, "y": 1, "w": 212, "h": 221 },
+      "sourceSize": { "w": 664, "h": 326 },
+      "spriteSourceSize": { "x": 236, "y": 24, "w": 212, "h": 221 }
+    },
+    "0007.png": {
+      "frame": { "idx": 0, "x": 1161, "y": 1, "w": 213, "h": 223 },
+      "sourceSize": { "w": 664, "h": 326 },
+      "spriteSourceSize": { "x": 236, "y": 23, "w": 213, "h": 223 }
+    }
+  },
+  "meta": {
+    "image": "hit_physical007.png",
+    "prefix": "skilleffect/hit_physical007/",
+    "scale": "1"
+  },
+  "offset": { "footY": 163.1, "footX": 321.6 }
+}

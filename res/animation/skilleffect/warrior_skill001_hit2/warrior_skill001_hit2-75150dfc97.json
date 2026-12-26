@@ -1,0 +1,51 @@
+{
+  "frames": {
+    "0000.png": {
+      "frame": {
+        "idx": 0,
+        "x": 574,
+        "y": 1,
+        "w": 366,
+        "h": 130
+      },
+      "sourceSize": {
+        "w": 613,
+        "h": 221
+      },
+      "spriteSourceSize": {
+        "x": 121,
+        "y": 36,
+        "w": 366,
+        "h": 130
+      }
+    },
+    "0001.png": {
+      "frame": {
+        "idx": 0,
+        "x": 1,
+        "y": 1,
+        "w": 571,
+        "h": 207
+      },
+      "sourceSize": {
+        "w": 613,
+        "h": 221
+      },
+      "spriteSourceSize": {
+        "x": 18,
+        "y": 2,
+        "w": 571,
+        "h": 207
+      }
+    }
+  },
+  "meta": {
+    "image": "warrior_skill001_hit2.png",
+    "prefix": "skilleffect/warrior_skill001_hit2/",
+    "scale": "1"
+  },
+  "offset": {
+    "footY": 106.1,
+    "footX": 306.15
+  }
+}
