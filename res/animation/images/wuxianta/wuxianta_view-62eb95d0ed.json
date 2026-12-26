@@ -1,0 +1,20 @@
+{
+  "frames" : { 
+    "0000.png" : {
+      "frame":{
+        "idx": 0,
+        "x" : 1,
+        "y" : 1,
+        "w" : 160,
+        "h" : 106
+      },
+      "sourceSize": { "w":238, "h":186 },
+      "spriteSourceSize": { "x":50, "y":49, "w":160, "h":106 }
+    }
+  },
+  "meta": {
+    "image": "wuxianta_view.png",
+    "prefix": "wuxianta_view/",
+    "scale": "1"
+  }
+}

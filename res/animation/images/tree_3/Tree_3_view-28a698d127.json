@@ -1,0 +1,20 @@
+{
+  "frames" : { 
+    "0000.png" : {
+      "frame":{
+        "idx": 0,
+        "x" : 1,
+        "y" : 1,
+        "w" : 252,
+        "h" : 209
+      },
+      "sourceSize": { "w":352, "h":294 },
+      "spriteSourceSize": { "x":36, "y":45, "w":252, "h":209 }
+    }
+  },
+  "meta": {
+    "image": "Tree_3_view.png",
+    "prefix": "Tree_3_view/",
+    "scale": "1"
+  }
+}

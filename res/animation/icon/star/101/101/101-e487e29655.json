@@ -1,0 +1,32 @@
+{
+    "frames": {
+        "101.png": {
+            "frame": {
+                "idx": 0,
+                "x": 1,
+                "y": 1,
+                "w": 804,
+                "h": 124
+            },
+            "sourceSize": {
+                "w": 806,
+                "h": 126
+            },
+            "spriteSourceSize": {
+                "x": 1,
+                "y": 1,
+                "w": 804,
+                "h": 124
+            }
+        }
+    },
+    "meta": {
+        "image": "101.png",
+        "prefix": "icon/star/101/101/",
+        "scale": "1"
+    },
+    "offset": {
+        "footY": 51.75,
+        "footX": 53.65
+    }
+}

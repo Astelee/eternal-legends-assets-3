@@ -1,0 +1,20 @@
+{
+  "frames" : { 
+    "trainingground_view.png" : {
+      "frame":{
+        "idx": 0,
+        "x" : 1,
+        "y" : 1,
+        "w" : 193,
+        "h" : 172
+      },
+      "sourceSize": { "w":229, "h":206 },
+      "spriteSourceSize": { "x":18, "y":17, "w":193, "h":172 }
+    }
+  },
+  "meta": {
+    "image": "trainingground_view.png",
+    "prefix": "images/trainingground/",
+    "scale": "1"
+  }
+}

@@ -1,0 +1,20 @@
+{
+  "frames" : { 
+    "campsite3_view.png" : {
+      "frame":{
+        "idx": 0,
+        "x" : 1,
+        "y" : 1,
+        "w" : 204,
+        "h" : 121
+      },
+      "sourceSize": { "w":212, "h":124 },
+      "spriteSourceSize": { "x":4, "y":1, "w":204, "h":121 }
+    }
+  },
+  "meta": {
+    "image": "campsite3_view.png",
+    "prefix": "images/campsite3/",
+    "scale": "1"
+  }
+}

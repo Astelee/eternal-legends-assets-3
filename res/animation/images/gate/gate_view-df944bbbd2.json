@@ -1,0 +1,20 @@
+{
+  "frames" : { 
+    "gate_view.png" : {
+      "frame":{
+        "idx": 0,
+        "x" : 1,
+        "y" : 1,
+        "w" : 188,
+        "h" : 265
+      },
+      "sourceSize": { "w":188, "h":265 },
+      "spriteSourceSize": { "x":0, "y":0, "w":188, "h":265 }
+    }
+  },
+  "meta": {
+    "image": "gate_view.png",
+    "prefix": "images/gate/",
+    "scale": "1"
+  }
+}

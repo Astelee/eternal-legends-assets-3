@@ -1,0 +1,20 @@
+{
+  "frames" : { 
+    "startower_view.png" : {
+      "frame":{
+        "idx": 0,
+        "x" : 1,
+        "y" : 1,
+        "w" : 185,
+        "h" : 224
+      },
+      "sourceSize": { "w":224, "h":224 },
+      "spriteSourceSize": { "x":29, "y":0, "w":185, "h":224 }
+    }
+  },
+  "meta": {
+    "image": "startower_view.png",
+    "prefix": "images/startower/",
+    "scale": "1"
+  }
+}

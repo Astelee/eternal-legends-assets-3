@@ -1,0 +1,20 @@
+{
+  "frames" : { 
+    "fortress_view.png" : {
+      "frame":{
+        "idx": 0,
+        "x" : 1,
+        "y" : 1,
+        "w" : 177,
+        "h" : 170
+      },
+      "sourceSize": { "w":193, "h":186 },
+      "spriteSourceSize": { "x":8, "y":8, "w":177, "h":170 }
+    }
+  },
+  "meta": {
+    "image": "fortress_view.png",
+    "prefix": "images/fortress/",
+    "scale": "1"
+  }
+}
